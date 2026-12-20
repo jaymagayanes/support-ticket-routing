@@ -1,4 +1,4 @@
-# AI Support Operations Demo
+# Support Ticket Routing
 **Zendesk-Style Ticket Automation & Workflow System**
 
 This project is my attempt at building a practical AI-assisted support operations workflow inspired by platforms like Zendesk and Salesforce.
